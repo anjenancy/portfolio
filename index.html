@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ANJE NANCY D S – Computer Science Engineering Student at K. Ramakrishnan College of Technology. Portfolio showcasing skills, projects, and achievements.">
+    <meta name="keywords" content="ANJE NANCY, portfolio, computer science, engineering student, Tamil Nadu, CSE">
+    <meta name="author" content="ANJE NANCY D S">
+    <meta property="og:title" content="ANJE NANCY D S | CSE Student Portfolio">
+    <meta property="og:description" content="Passionate about learning, innovation, and creating meaningful solutions through technology.">
+    <meta property="og:type" content="website">
+    <title>ANJE NANCY D S | CSE Student Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ======================== NAVBAR ======================== -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main Navigation">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo" aria-label="Go to home">
+                <span class="logo-icon">AN</span>
+                <span class="logo-text">Anje Nancy</span>
+            </a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-links" id="nav-links" role="list">
+                <li><a href="#home" class="nav-link active" aria-label="Home section">Home</a></li>
+                <li><a href="#about" class="nav-link" aria-label="About section">About</a></li>
+                <li><a href="#education" class="nav-link" aria-label="Education section">Education</a></li>
+                <li><a href="#skills" class="nav-link" aria-label="Skills section">Skills</a></li>
+                <li><a href="#projects" class="nav-link" aria-label="Projects section">Projects</a></li>
+                <li><a href="#certifications" class="nav-link" aria-label="Certifications section">Certs</a></li>
+                <li><a href="#extracurricular" class="nav-link" aria-label="Activities section">Activities</a></li>
+                <li><a href="#contact" class="nav-link" aria-label="Contact section">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark/light mode">
+                <i class="fas fa-moon" id="theme-icon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ======================== HERO SECTION ======================== -->
+    <section id="home" class="hero" aria-label="Hero Section">
+        <div class="hero-bg-shapes" aria-hidden="true">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <span class="badge-dot" aria-hidden="true"></span>
+                    <span>Available for Internships</span>
+                </div>
+                <h1 class="hero-name">
+                    <span class="greeting">Hello, I'm</span>
+                    <span class="name-highlight">ANJE NANCY D S</span>
+                </h1>
+                <h2 class="hero-title">Computer Science Engineering Student</h2>
+                <p class="hero-tagline">
+                    "Passionate about learning, innovation, and creating meaningful solutions through technology."
+                </p>
+                <div class="hero-meta">
+                    <span class="meta-item">
+                        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                        Tamil Nadu, India
+                    </span>
+                    <span class="meta-item">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        <a href="mailto:anjenancy0109@gmail.com">anjenancy0109@gmail.com</a>
+                    </span>
+                    <span class="meta-item">
+                        <i class="fas fa-phone" aria-hidden="true"></i>
+                        <a href="tel:7845793573">7845793573</a>
+                    </span>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary" id="view-portfolio-btn">
+                        <i class="fas fa-briefcase" aria-hidden="true"></i>
+                        View Portfolio
+                    </a>
+                    <a href="#contact" class="btn btn-outline" id="contact-me-btn">
+                        <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="profile-ring" aria-hidden="true">
+                    <div class="profile-avatar">
+                        <div class="avatar-initials">AN</div>
+                    </div>
+                    <div class="ring-orbit ring-1">
+                        <div class="orbit-dot"><i class="fas fa-code"></i></div>
+                    </div>
+                    <div class="ring-orbit ring-2">
+                        <div class="orbit-dot"><i class="fas fa-graduation-cap"></i></div>
+                    </div>
+                    <div class="ring-orbit ring-3">
+                        <div class="orbit-dot"><i class="fas fa-lightbulb"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true">
+            <a href="#about" class="scroll-down">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- ======================== ABOUT SECTION ======================== -->
+    <section id="about" class="section about-section" aria-label="About Me">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Who I Am</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="section-divider" aria-hidden="true"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-card main-about" data-animate="fade-left">
+                    <div class="about-intro">
+                        <div class="about-icon-wrap" aria-hidden="true">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <div class="about-text">
+                            <p class="about-lead">
+                                I am a dedicated Computer Science and Engineering student at
+                                <strong>K. Ramakrishnan College of Technology</strong> with a CGPA of <strong>8.0</strong>.
+                            </p>
+                            <p>
+                                I am passionate about learning emerging technologies, enhancing my problem-solving abilities, and applying technical knowledge to real-world challenges. I enjoy continuous learning and actively participate in activities that help me grow both personally and professionally.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="about-aspirations">
+                        <h3><i class="fas fa-rocket" aria-hidden="true"></i> Career Aspirations</h3>
+                        <p>
+                            I aspire to grow into a skilled software engineer who contributes meaningfully to impactful technology solutions. My goal is to leverage my academic knowledge and hands-on experience to build innovative products that solve real-world problems and improve lives.
+                        </p>
+                    </div>
+                    <div class="about-languages">
+                        <h3><i class="fas fa-language" aria-hidden="true"></i> Languages</h3>
+                        <div class="lang-tags">
+                            <span class="lang-tag"><i class="fas fa-comments" aria-hidden="true"></i> Tamil</span>
+                            <span class="lang-tag"><i class="fas fa-comments" aria-hidden="true"></i> English</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-sidebar">
+                    <div class="strengths-card card" data-animate="fade-right">
+                        <h3 class="card-title"><i class="fas fa-star" aria-hidden="true"></i> Personal Strengths</h3>
+                        <ul class="strengths-list" role="list">
+                            <li class="strength-item">
+                                <i class="fas fa-comments" aria-hidden="true"></i>
+                                <span>Communication</span>
+                            </li>
+                            <li class="strength-item">
+                                <i class="fas fa-users" aria-hidden="true"></i>
+                                <span>Teamwork</span>
+                            </li>
+                            <li class="strength-item">
+                                <i class="fas fa-crown" aria-hidden="true"></i>
+                                <span>Leadership</span>
+                            </li>
+                            <li class="strength-item">
+                                <i class="fas fa-sync-alt" aria-hidden="true"></i>
+                                <span>Adaptability</span>
+                            </li>
+                            <li class="strength-item">
+                                <i class="fas fa-bolt" aria-hidden="true"></i>
+                                <span>Quick Learning</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="hobbies-card card" data-animate="fade-right" style="animation-delay:0.15s">
+                        <h3 class="card-title"><i class="fas fa-heart" aria-hidden="true"></i> Hobbies &amp; Interests</h3>
+                        <div class="hobbies-grid">
+                            <div class="hobby-item">
+                                <div class="hobby-icon"><i class="fas fa-shuttlecock" aria-hidden="true">🏸</i></div>
+                                <span>Shuttle Badminton</span>
+                            </div>
+                            <div class="hobby-item">
+                                <div class="hobby-icon"><span aria-hidden="true">🎨</span></div>
+                                <span>Drawing</span>
+                            </div>
+                            <div class="hobby-item">
+                                <div class="hobby-icon"><span aria-hidden="true">🧶</span></div>
+                                <span>Crochet</span>
+                            </div>
+                            <div class="hobby-item">
+                                <div class="hobby-icon"><span aria-hidden="true">📚</span></div>
+                                <span>Reading</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== EDUCATION SECTION ======================== -->
+    <section id="education" class="section education-section" aria-label="Education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Academic Journey</span>
+                <h2 class="section-title">Education</h2>
+                <div class="section-divider" aria-hidden="true"></div>
+            </div>
+            <div class="timeline" role="list">
+                <div class="timeline-item" data-animate="fade-up" role="listitem">
+                    <div class="timeline-marker" aria-hidden="true">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="timeline-card card">
+                        <div class="timeline-header">
+                            <div class="timeline-badge">Current</div>
+                            <div class="timeline-period">
+                                <i class="fas fa-calendar" aria-hidden="true"></i>
+                                2024 – 2028
+                            </div>
+                        </div>
+                        <h3 class="timeline-degree">Bachelor of Engineering (B.E.)</h3>
+                        <h4 class="timeline-major">Computer Science and Engineering</h4>
+                        <p class="timeline-institution">
+                            <i class="fas fa-university" aria-hidden="true"></i>
+                            K. Ramakrishnan College of Technology
+                        </p>
+                        <div class="timeline-meta">
+                            <div class="meta-stat">
+                                <span class="stat-label">CGPA</span>
+                                <span class="stat-value">8.0</span>
+                            </div>
+                            <div class="meta-stat">
+                                <span class="stat-label">Expected Graduation</span>
+                                <span class="stat-value">2028</span>
+                            </div>
+                            <div class="meta-stat">
+                                <span class="stat-label">Location</span>
+                                <span class="stat-value">Tamil Nadu, India</span>
+                            </div>
+                        </div>
+                        <div class="cgpa-bar-wrap">
+                            <div class="cgpa-label">
+                                <span>Academic Performance</span>
+                                <span>CGPA: 8.0 / 10.0</span>
+                            </div>
+                            <div class="cgpa-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="CGPA 8.0 out of 10">
+                                <div class="cgpa-fill" style="width: 0%" data-width="80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== SKILLS SECTION ======================== -->
+    <section id="skills" class="section skills-section" aria-label="Skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What I Know</span>
+                <h2 class="section-title">Skills</h2>
+                <div class="section-divider" aria-hidden="true"></div>
+            </div>
+            <div class="skills-grid">
+                <!-- Technical Skills -->
+                <div class="skills-category card" data-animate="fade-up">
+                    <h3 class="category-title">
+                        <i class="fas fa-laptop-code" aria-hidden="true"></i>
+                        Technical Skills
+                    </h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fas fa-code" aria-hidden="true"></i>
+                                <span class="skill-name">Programming Fundamentals</span>
+                                <span class="skill-percent">75%</span>
+                            </div>
+                            <div class="skill-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Programming Fundamentals: 75%">
+                                <div class="skill-fill" data-width="75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fas fa-puzzle-piece" aria-hidden="true"></i>
+                                <span class="skill-name">Problem Solving</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Problem Solving: 80%">
+                                <div class="skill-fill" data-width="80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fas fa-desktop" aria-hidden="true"></i>
+                                <span class="skill-name">Computer Basics</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Computer Basics: 90%">
+                                <div class="skill-fill" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fas fa-file-word" aria-hidden="true"></i>
+                                <span class="skill-name">Microsoft Office</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Microsoft Office: 85%">
+                                <div class="skill-fill" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fas fa-search" aria-hidden="true"></i>
+                                <span class="skill-name">Internet &amp; Digital Research</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="skill-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Internet and Digital Research: 88%">
+                                <div class="skill-fill" data-width="88%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="skills-category card" data-animate="fade-up" style="animation-delay:0.15s">
+                    <h3 class="category-title">
+                        <i class="fas fa-brain" aria-hidden="true"></i>
+                        Soft Skills
+                    </h3>
+                    <div class="soft-skills-grid">
+                        <div class="soft-skill-card">
+                            <div class="soft-skill-icon" aria-hidden="true">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <span>Communication</span>
+                        </div>
+                        <div class="soft-skill-card">
+                            <div class="soft-skill-icon" aria-hidden="true">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <span>Teamwork</span>
+                        </div>
+                        <div class="soft-skill-card">
+                            <div class="soft-skill-icon" aria-hidden="true">
+                                <i class="fas fa-crown"></i>
+                            </div>
+                            <span>Leadership</span>
+                        </div>
+                        <div class="soft-skill-card">
+                            <div class="soft-skill-icon" aria-hidden="true">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <span>Time Management</span>
+                        </div>
+                        <div class="soft-skill-card">
+                            <div class="soft-skill-icon" aria-hidden="true">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                            <span>Adaptability</span>
+                        </div>
+                        <div class="soft-skill-card">
+                            <div class="soft-skill-icon" aria-hidden="true">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <span>Quick Learning</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== PROJECTS SECTION ======================== -->
+    <section id="projects" class="section projects-section" aria-label="Projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Work</span>
+                <h2 class="section-title">Projects</h2>
+                <div class="section-divider" aria-hidden="true"></div>
+                <p class="section-subtitle">Projects will be updated as I continue my academic and technical journey.</p>
+            </div>
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <article class="project-card card" data-animate="fade-up">
+                    <div class="project-image-wrap">
+                        <div class="project-image-placeholder">
+                            <i class="fas fa-code" aria-hidden="true"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="View GitHub repository">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="project-link" aria-label="View live demo">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                        <div class="project-status-badge">Coming Soon</div>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">Project Alpha</h3>
+                        <p class="project-desc">An upcoming project focused on applying programming fundamentals and problem-solving techniques to build a functional application.</p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Problem Solving</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-btn" aria-label="View code on GitHub">
+                                <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                            </a>
+                            <a href="#" class="project-btn project-btn-outline" aria-label="View live demo">
+                                <i class="fas fa-play" aria-hidden="true"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Project Card 2 -->
+                <article class="project-card card" data-animate="fade-up" style="animation-delay:0.1s">
+                    <div class="project-image-wrap">
+                        <div class="project-image-placeholder style-2">
+                            <i class="fas fa-database" aria-hidden="true"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="View GitHub repository">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="project-link" aria-label="View live demo">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                        <div class="project-status-badge">In Progress</div>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">Project Beta</h3>
+                        <p class="project-desc">A data-driven project leveraging digital research and structured data management to deliver insights and solutions.</p>
+                        <div class="project-tags">
+                            <span class="tag">Data</span>
+                            <span class="tag">Research</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-btn" aria-label="View code on GitHub">
+                                <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                            </a>
+                            <a href="#" class="project-btn project-btn-outline" aria-label="View live demo">
+                                <i class="fas fa-play" aria-hidden="true"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Project Card 3 -->
+                <article class="project-card card" data-animate="fade-up" style="animation-delay:0.2s">
+                    <div class="project-image-wrap">
+                        <div class="project-image-placeholder style-3">
+                            <i class="fas fa-globe" aria-hidden="true"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="View GitHub repository">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="project-link" aria-label="View live demo">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                        <div class="project-status-badge">Planned</div>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">Project Gamma</h3>
+                        <p class="project-desc">A web-based project that demonstrates the integration of modern technologies to create an interactive user experience.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML/CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-btn" aria-label="View code on GitHub">
+                                <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                            </a>
+                            <a href="#" class="project-btn project-btn-outline" aria-label="View live demo">
+                                <i class="fas fa-play" aria-hidden="true"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== CERTIFICATIONS SECTION ======================== -->
+    <section id="certifications" class="section certifications-section" aria-label="Certifications">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Credentials</span>
+                <h2 class="section-title">Certifications</h2>
+                <div class="section-divider" aria-hidden="true"></div>
+                <p class="section-subtitle">Certifications will be added as I complete courses and training programs.</p>
+            </div>
+            <div class="certs-grid">
+                <div class="cert-card card placeholder-card" data-animate="fade-up">
+                    <div class="cert-icon-wrap" aria-hidden="true">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="cert-body">
+                        <div class="cert-placeholder-badge">Upcoming</div>
+                        <h3 class="cert-title">Online Course Certification</h3>
+                        <p class="cert-issuer"><i class="fas fa-building" aria-hidden="true"></i> Issuing Organization</p>
+                        <p class="cert-desc">Relevant technology certification to be added upon completion.</p>
+                    </div>
+                </div>
+                <div class="cert-card card placeholder-card" data-animate="fade-up" style="animation-delay:0.1s">
+                    <div class="cert-icon-wrap" aria-hidden="true">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="cert-body">
+                        <div class="cert-placeholder-badge">Upcoming</div>
+                        <h3 class="cert-title">Technical Workshop Certificate</h3>
+                        <p class="cert-issuer"><i class="fas fa-building" aria-hidden="true"></i> Institution / Platform</p>
+                        <p class="cert-desc">Workshop or training program certificate to be updated here.</p>
+                    </div>
+                </div>
+                <div class="cert-card card placeholder-card" data-animate="fade-up" style="animation-delay:0.2s">
+                    <div class="cert-icon-wrap" aria-hidden="true">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <div class="cert-body">
+                        <div class="cert-placeholder-badge">Upcoming</div>
+                        <h3 class="cert-title">Professional Skill Badge</h3>
+                        <p class="cert-issuer"><i class="fas fa-building" aria-hidden="true"></i> Certifying Body</p>
+                        <p class="cert-desc">Professional badge or credential to be showcased upon earning.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== ACHIEVEMENTS SECTION ======================== -->
+    <section id="achievements" class="section achievements-section" aria-label="Achievements">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Milestones</span>
+                <h2 class="section-title">Achievements</h2>
+                <div class="section-divider" aria-hidden="true"></div>
+                <p class="section-subtitle">Academic and competition achievements to be updated as I progress in my journey.</p>
+            </div>
+            <div class="achievements-grid">
+                <div class="achievement-card card" data-animate="fade-up">
+                    <div class="achievement-icon" aria-hidden="true">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="achievement-body">
+                        <span class="achievement-badge">Academic</span>
+                        <h3>Academic Excellence</h3>
+                        <p>Maintained a consistent CGPA of 8.0 demonstrating dedication and discipline in academic pursuits.</p>
+                        <span class="achievement-year">2024 – Present</span>
+                    </div>
+                </div>
+                <div class="achievement-card card" data-animate="fade-up" style="animation-delay:0.1s">
+                    <div class="achievement-icon" aria-hidden="true">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="achievement-body">
+                        <span class="achievement-badge upcoming">Upcoming</span>
+                        <h3>Competition Award</h3>
+                        <p>Awards and recognitions from hackathons, coding contests, and academic competitions to be added here.</p>
+                        <span class="achievement-year">Future</span>
+                    </div>
+                </div>
+                <div class="achievement-card card" data-animate="fade-up" style="animation-delay:0.2s">
+                    <div class="achievement-icon" aria-hidden="true">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <div class="achievement-body">
+                        <span class="achievement-badge nss">NSS</span>
+                        <h3>NSS Volunteer</h3>
+                        <p>Active participant in the National Service Scheme, contributing to social welfare and community service activities.</p>
+                        <span class="achievement-year">2024 – Present</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== EXTRACURRICULAR SECTION ======================== -->
+    <section id="extracurricular" class="section extra-section" aria-label="Extracurricular Activities">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Beyond Academics</span>
+                <h2 class="section-title">Extracurricular Activities</h2>
+                <div class="section-divider" aria-hidden="true"></div>
+            </div>
+            <div class="extra-grid">
+                <div class="extra-card card nss-card" data-animate="fade-up">
+                    <div class="extra-header">
+                        <div class="extra-icon" aria-hidden="true">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <div>
+                            <h3 class="extra-title">National Service Scheme</h3>
+                            <span class="extra-subtitle">NSS Volunteer</span>
+                        </div>
+                    </div>
+                    <p class="extra-desc">
+                        Active volunteer involved in community service initiatives. Participated in social awareness and welfare activities. Developed leadership, teamwork, and organizational skills through meaningful contributions to society.
+                    </p>
+                    <div class="extra-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle" aria-hidden="true"></i>
+                            <span>Community Service Initiatives</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle" aria-hidden="true"></i>
+                            <span>Social Awareness Campaigns</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle" aria-hidden="true"></i>
+                            <span>Leadership Development</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle" aria-hidden="true"></i>
+                            <span>Organizational Skills</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-gained-card card" data-animate="fade-right">
+                    <h3 class="card-title"><i class="fas fa-chart-line" aria-hidden="true"></i> Skills Gained</h3>
+                    <div class="skills-gained-list">
+                        <div class="gained-item">
+                            <div class="gained-icon" aria-hidden="true"><i class="fas fa-crown"></i></div>
+                            <div>
+                                <strong>Leadership</strong>
+                                <p>Leading small groups in community events and service drives.</p>
+                            </div>
+                        </div>
+                        <div class="gained-item">
+                            <div class="gained-icon" aria-hidden="true"><i class="fas fa-users"></i></div>
+                            <div>
+                                <strong>Teamwork</strong>
+                                <p>Collaborating with peers and communities for shared goals.</p>
+                            </div>
+                        </div>
+                        <div class="gained-item">
+                            <div class="gained-icon" aria-hidden="true"><i class="fas fa-tasks"></i></div>
+                            <div>
+                                <strong>Organization</strong>
+                                <p>Planning and executing events with attention to detail.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== CONTACT SECTION ======================== -->
+    <section id="contact" class="section contact-section" aria-label="Contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact Me</h2>
+                <div class="section-divider" aria-hidden="true"></div>
+                <p class="section-subtitle">Feel free to reach out for academic collaborations, internship opportunities, or just a friendly chat!</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info" data-animate="fade-left">
+                    <div class="contact-card card">
+                        <div class="contact-item">
+                            <div class="contact-icon-wrap" aria-hidden="true">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Email</span>
+                                <a href="mailto:anjenancy0109@gmail.com" class="contact-value">anjenancy0109@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon-wrap" aria-hidden="true">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Phone</span>
+                                <a href="tel:7845793573" class="contact-value">7845793573</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon-wrap" aria-hidden="true">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Location</span>
+                                <span class="contact-value">Tamil Nadu, India</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon-wrap" aria-hidden="true">
+                                <i class="fas fa-university"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Institution</span>
+                                <span class="contact-value">K. Ramakrishnan College of Technology</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrap" data-animate="fade-right">
+                    <form class="contact-form card" id="contact-form" novalidate aria-label="Contact form">
+                        <h3 class="form-title">Send a Message</h3>
+                        <div class="form-group">
+                            <label for="contact-name" class="form-label">Your Name</label>
+                            <input type="text" id="contact-name" name="name" class="form-input" placeholder="John Doe" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email" class="form-label">Your Email</label>
+                            <input type="email" id="contact-email" name="email" class="form-input" placeholder="john@example.com" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject" class="form-label">Subject</label>
+                            <input type="text" id="contact-subject" name="subject" class="form-input" placeholder="Internship Opportunity / Collaboration">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message" class="form-label">Message</label>
+                            <textarea id="contact-message" name="message" class="form-textarea" rows="5" placeholder="Write your message here..." required aria-required="true"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="contact-submit-btn">
+                            <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                            Send Message
+                        </button>
+                        <div class="form-success" id="form-success" role="alert" aria-live="polite">
+                            <i class="fas fa-check-circle" aria-hidden="true"></i>
+                            Message sent successfully! I'll get back to you soon.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="logo-icon">AN</span>
+                    <span class="footer-name">ANJE NANCY D S</span>
+                </div>
+                <p class="footer-tagline">Computer Science Engineering Student | Tamil Nadu, India</p>
+                <div class="footer-links">
+                    <a href="mailto:anjenancy0109@gmail.com" class="footer-link" aria-label="Send email">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                    </a>
+                    <a href="tel:7845793573" class="footer-link" aria-label="Call">
+                        <i class="fas fa-phone" aria-hidden="true"></i>
+                    </a>
+                    <a href="#" class="footer-link" aria-label="Visit GitHub profile">
+                        <i class="fab fa-github" aria-hidden="true"></i>
+                    </a>
+                    <a href="#" class="footer-link" aria-label="Visit LinkedIn profile">
+                        <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-divider" aria-hidden="true"></div>
+            <div class="footer-bottom">
+                <p class="footer-copy">© 2026 ANJE NANCY D S. All Rights Reserved.</p>
+                <p class="footer-sub">Crafted with <span aria-label="love">❤️</span> &amp; passion</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======================== SCROLL TO TOP ======================== -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll back to top" title="Back to top">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Main JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
